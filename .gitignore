@@ -3,6 +3,10 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+
+data/archive/*
+
+
 # C extensions
 *.so
 
@@ -221,3 +225,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+code/interim/*
+archive/CyberThreats.ipynb
+archive/Data_Sources_Slides.pptx
+archive/Presentation.pptx
+archive/data/eurepoc_ransomware.csv
+archive/data/ransomware_live_decade.csv
+archive/data/archive/eurepoc_ransomware_columns.csv
+archive/data/archive/eurepoc_worldbank_columns.csv
+archive/data/archive/ransomware_live_decade_columns.csv
+archive/data/archive/references/Ransomware-Decade_Sarabi-USENIX2025.pdf
+archive/interim/HW8_WorldBank(BB).ipynb
+archive/interim/hw8.ipynb
+archive/interim/Ransomware-Decade-EDA.ipynb
+archive/interim/Ransomware.ipynb
+archive/output/country_2025_ransomware_worldbank.csv
+archive/output/country_year_merged.csv
+archive/output/eurepoc_ransomware_links.csv
+archive/output/monthly_merged.csv
