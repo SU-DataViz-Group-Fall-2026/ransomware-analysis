@@ -125,7 +125,7 @@ The following design choices apply across all figures and are described once her
 
 *Figure 1: Ransomware victims posted on leak sites per month, January 2022 to October 2026 (Ransomware.live). The thick line is the 12-month average; dashed lines give each year's average.*
 
-![Figure 1](img/visualization.png)
+![Figure 1](img/visualization.svg)
 
 *Figure 1* measures how fast leak-site victims are growing. Gangs now name about three times as many victims per month as in 2022: an average of 264 a month in 2022 and 855 in 2026. Spikes can come from a single group, such as Cl0p posting 335 of the 1,049 victims in February 2025.
 
@@ -133,7 +133,7 @@ A line over a light area is the standard form for a monthly time series, and the
 
 *Figure 2: Victims, active groups and victims per active group, each indexed to its January to June 2022 average (= 100), three-month moving average*
 
-![Figure 2](img/visualization2.png)
+![Figure 2](img/visualization2.svg)
 
 Monthly victims equal active groups multiplied by victims per group, so *Figure 2* asks which of the two drove the growth. By October 2026 victims were at 4.0 times their early-2022 level and active groups at 3.6 times, while victims per group stayed at 1.1 times. About 93% of the growth comes from more groups, not busier ones.
 
@@ -141,7 +141,7 @@ Indexing puts three measures with different units on one scale, where 100 means 
 
 *Figure 3: Monthly victims for the 15 biggest ransomware groups, sorted by first appearance, with major takedowns and shutdowns marked.*
 
-![Figure 3](img/visualization3.png)
+![Figure 3](img/visualization3.svg)
 
 *Figure 3* shows how long the biggest groups stay active and who replaces them. LockBit fades after the police operation against it in February 2024, ALPHV (BlackCat) disappears after its exit scam in March 2024, and RansomHub goes offline in April 2025. Qilin and The Gentlemen now post the most victims. The 10 biggest groups account for only 45% of all victims, so no single takedown has reduced the total for long.
 
@@ -151,7 +151,7 @@ A heat map gives each group its own row, so periods of activity read at a glance
 
 *Figure 4: Share of EuRepoC incidents that hit at least one highly connected country (over 80% of people online), 2011 to 2024.*
 
-![Figure 4](img/visualization4.png)
+![Figure 4](img/visualization4.svg)
 
 Figure 4 tests whether being online makes a country a bigger target. In 2011 only 22% of incidents hit a highly connected country; by 2024, 93% did. The largest jumps line up with hacking around the 2016 US election and with Russia's invasion of Ukraine in 2022.
 
@@ -159,7 +159,7 @@ One line answers one question, and the y-axis runs from 0% to 100% so the rise i
 
 *Figure 5: Share of EuRepoC incidents by World Bank income group of the attacking country (left, orange) and the attacked country (right, navy).*
 
-![Figure 5](img/visualization5.png)
+![Figure 5](img/visualization5.svg)
 
 *Figure 5* compares the wealth of the countries behind political cyber attacks with the wealth of the countries they hit. Attacks flow mostly from middle-income countries toward rich ones. Upper-middle-income countries such as China, Iran, and Ukraine account for 45% of attributed attackers, and middle-income countries overall for 56%. On the target side, two-thirds of incidents (67%) hit high-income countries such as the United States and Germany, while low-income countries are rarely targeted (3%).
 
@@ -169,7 +169,7 @@ It should be noted that the attacker side includes only incidents with an attrib
 
 *Figure 6: Share of EuRepoC incidents by attacker type and start year, 2010 to 2024.*
 
-![Figure 6](img/visualization6.png)
+![Figure 6](img/visualization6.svg)
 
 This figure shows how much of the cyber incident record is attributed, and to which kind of actor. From 2010 to 2016, most incidents were attributed, largely to non-state actors. State and state-affiliated attackers grew to about two-thirds of incidents in 2019 and 2020. After 2021, the unattributed share rose sharply, to almost 60% in 2024. A check of the 41 state-backed incidents in 2020 found only one linked to an election, so the earlier peak reflects broader state activity rather than a single event.
 
@@ -181,7 +181,7 @@ One consideration is attribution often comes years after an incident, so recent 
 
 *Figure 7: Distribution of weighted cyber intensity for ransomware incidents (n = 476) and all other EuRepoC incidents (n = 2,597), 2000 to 2024.*
 
-![Figure 7](img/visualization7.png)
+![Figure 7](img/visualization7.svg)
 
 This figure tests whether ransomware incidents are more severe than other cyber incidents. They are: the median ransomware incident scores 4 on EuRepoC's intensity scale, compared with 2 for other incidents. Nearly all ransomware incidents score between 3 and 6, while other incidents cluster at 1.
 
@@ -191,7 +191,7 @@ Note, the intensity score adds up data theft, disruption, and hijacking, and ran
 
 *Figure 8: Top 10 sectors among Ransomware.live victims with a known sector, 2025.*
 
-![Figure 8](img/visualization8.png)
+![Figure 8](img/visualization8.svg)
 
 *Figure 8* shows which sectors gangs post the most victims from. Manufacturing leads with 1,526 victims (20%), followed by technology (1,214, 16%) and professional services (1,205, 16%), so these three make up about half of all 2025 victims with a known sector. Healthcare is fifth with 648 (8%).
 
@@ -199,7 +199,7 @@ Ranked horizontal bars on a shared baseline make the order easy to read and leav
 
 *Figure 9: Ransomware leak-site victims in 2025 by country, raw counts (left) and victims per million people (right).*
 
-![Figure 9](img/visualization9.png)
+![Figure 9](img/visualization9.svg)
 
 *Figure 9* asks whether the geography of ransomware changes once country size is taken into account. In raw counts the United States (3,809 victims) stands alone, and large countries such as India and Brazil stand out. Per million people, small wealthy countries such as Singapore (11.1) and Canada (9.3) rise to the top, while India (0.1 per million) drops to the lowest class.
 
@@ -207,7 +207,7 @@ Two maps side by side with the same blue palette and binned classes let the read
 
 *Figure 10: Leak-site victims per million people in 2025 against GDP per capita in 2024, both on log scales.*
 
-![Figure 10](img/visualization10.png)
+![Figure 10](img/visualization10.svg)
 
 *Figure 10* tests whether richer countries are named on leak sites more often per person. They are: victims per million people rise closely with GDP per capita (log-log correlation = 0.89). The median high-income country has 2.3 victims per million, compared with 0.04 for low-income countries, a gap of about 60 times. China and Russia sit far below the trend line. China has about 0.03 victims per million despite a GDP per capita of around \$13,000. The data cannot explain this, but it is consistent with gangs avoiding some countries or with less reporting from them.
 
@@ -219,7 +219,7 @@ Log scales on both axes turn the relationship into a nearly straight line, summa
 
 *Figure 11: Share of Ransomware Decade incidents matched to Ransomware.live victims where each outcome was reported in the news, 2021 to 2024.*
 
-![Figure 11](img/visualization11.png)
+![Figure 11](img/visualization11.svg)
 
 *Figure 11* asks whether news coverage of ransomware has changed. Reports of operational impact fell from 62% to 33%, police involvement from 48% to 22%, encryption from 37% to 16%, and victims refusing to pay from 25% to 8%. Data exfiltration stayed at 69% in both years, which fits a shift from locking files toward pure data theft.
 
